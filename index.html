@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ali Alhasan — CV</title>
+  <meta name="description" content="Curriculum Vitae of Ali Alhasan — PhD candidate in AI/ML at Saint Petersburg Electrotechnical University (LETI).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --accent: #1f3a5f;
+      --accent-soft: #2d5689;
+      --text: #1a1a1a;
+      --muted: #595959;
+      --line: #d8d8d8;
+      --bg: #fafafa;
+      --card-bg: #ffffff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-weight: 400;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+      min-height: 100vh;
+      padding: 3rem 1.5rem 5rem;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    /* ===== Header ===== */
+    header {
+      text-align: center;
+      padding-bottom: 2.5rem;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 3rem;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 2.75rem);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--text);
+      margin-bottom: 0.4rem;
+    }
+
+    .tagline {
+      font-size: 1.05rem;
+      color: var(--accent);
+      font-weight: 500;
+      margin-bottom: 1.2rem;
+    }
+
+    .meta {
+      font-size: 0.92rem;
+      color: var(--muted);
+      letter-spacing: 0.02em;
+    }
+    .meta span { white-space: nowrap; }
+    .meta .dot {
+      display: inline-block;
+      margin: 0 0.6rem;
+      color: var(--line);
+    }
+
+    /* ===== Intro ===== */
+    .intro {
+      font-size: 1rem;
+      color: var(--text);
+      margin-bottom: 2.5rem;
+      line-height: 1.7;
+    }
+
+    .intro strong { color: var(--accent); font-weight: 600; }
+
+    /* ===== CV cards ===== */
+    .cv-grid {
+      display: grid;
+      gap: 1.25rem;
+      margin-bottom: 3rem;
+    }
+    @media (min-width: 640px) {
+      .cv-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    .cv-card {
+      background: var(--card-bg);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 1.6rem 1.5rem 1.4rem;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .cv-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(31, 58, 95, 0.08);
+      border-color: var(--accent);
+    }
+
+    .cv-card h2 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 0.6rem;
+      letter-spacing: 0.01em;
+    }
+
+    .cv-card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 1.2rem;
+      flex-grow: 1;
+      line-height: 1.55;
+    }
+
+    .cv-card .targets {
+      font-size: 0.8rem;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 0.4rem;
+      font-weight: 500;
+    }
+
+    .download-row {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-top: auto;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.55rem 0.95rem;
+      font-size: 0.88rem;
+      font-weight: 500;
+      text-decoration: none;
+      border-radius: 4px;
+      transition: background 0.15s ease, color 0.15s ease;
+      letter-spacing: 0.01em;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: white;
+    }
+    .btn-primary:hover {
+      background: var(--accent-soft);
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--accent);
+      border: 1px solid var(--line);
+    }
+    .btn-ghost:hover {
+      border-color: var(--accent);
+      background: var(--bg);
+    }
+
+    /* ===== Section ===== */
+    .section-label {
+      font-size: 0.78rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 1.2rem;
+    }
+
+    /* ===== Links list ===== */
+    .links {
+      display: grid;
+      gap: 0.7rem;
+      margin-bottom: 3rem;
+    }
+    @media (min-width: 540px) {
+      .links { grid-template-columns: 1fr 1fr; }
+    }
+
+    .link-row {
+      display: flex;
+      align-items: baseline;
+      gap: 0.5rem;
+      font-size: 0.95rem;
+    }
+    .link-row .label {
+      color: var(--muted);
+      font-size: 0.85rem;
+      min-width: 5.5rem;
+    }
+    .link-row a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.15s ease;
+    }
+    .link-row a:hover {
+      border-color: var(--accent);
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+      padding-top: 2rem;
+      border-top: 1px solid var(--line);
+    }
+
+    /* SVG icons */
+    .icon {
+      width: 14px;
+      height: 14px;
+      stroke: currentColor;
+      stroke-width: 2;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <header>
+      <h1>ALI ALHASAN</h1>
+      <p class="tagline">PhD Candidate · Artificial Intelligence &amp; Machine Learning</p>
+      <p class="meta">
+        <span>Saint Petersburg, Russia</span>
+        <span class="dot">·</span>
+        <span>aliyossefalhasan@gmail.com</span>
+      </p>
+    </header>
+
+    <p class="intro">
+      PhD candidate at <strong>Saint Petersburg Electrotechnical University (LETI)</strong>, working on neuro-symbolic knowledge representation for distributed multi-agent systems. My current research, NSK, builds compressed knowledge-graph embeddings that let independent agents reason together without losing structural meaning. First-author paper in revision for <strong>IEEE SCM 2026</strong>.
+    </p>
+
+    <div class="section-label">CV — two variants</div>
+
+    <div class="cv-grid">
+
+      <div class="cv-card">
+        <div class="targets">Academic · Research</div>
+        <h2>Research CV</h2>
+        <p>For postdoctoral positions, research labs, and academic applications. Leads with research interests, NSK as centerpiece, publications, and supervisor.</p>
+        <div class="download-row">
+          <a class="btn btn-primary" href="Ali_Alhasan_Research_CV.pdf" target="_blank" rel="noopener">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download PDF
+          </a>
+          <a class="btn btn-ghost" href="Ali_Alhasan_Research_CV.pdf" target="_blank" rel="noopener">View</a>
+        </div>
+      </div>
+
+      <div class="cv-card">
+        <div class="targets">Industry · Engineering</div>
+        <h2>Industry CV</h2>
+        <p>For ML engineer, AI engineer, and research engineer roles. Leads with technical skills and shipped systems; tighter, recruiter-scannable layout.</p>
+        <div class="download-row">
+          <a class="btn btn-primary" href="Ali_Alhasan_Industry_CV.pdf" target="_blank" rel="noopener">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download PDF
+          </a>
+          <a class="btn btn-ghost" href="Ali_Alhasan_Industry_CV.pdf" target="_blank" rel="noopener">View</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="section-label">Find me elsewhere</div>
+
+    <div class="links">
+      <div class="link-row">
+        <span class="label">GitHub</span>
+        <a href="https://github.com/AliAlhasan6" target="_blank" rel="noopener">github.com/AliAlhasan6</a>
+      </div>
+      <div class="link-row">
+        <span class="label">ORCID</span>
+        <a href="https://orcid.org/0009-0007-1496-2736" target="_blank" rel="noopener">0009-0007-1496-2736</a>
+      </div>
+      <div class="link-row">
+        <span class="label">Email</span>
+        <a href="mailto:aliyossefalhasan@gmail.com">aliyossefalhasan@gmail.com</a>
+      </div>
+      <div class="link-row">
+        <span class="label">LinkedIn</span>
+        <a href="#" target="_blank" rel="noopener"><em>[add your URL]</em></a>
+      </div>
+    </div>
+
+    <footer>
+      Last updated 2026 · <a href="https://github.com/AliAlhasan6/cv" style="color: var(--muted); text-decoration: underline;">source on GitHub</a>
+    </footer>
+
+  </div>
+
+</body>
+</html>
